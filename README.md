@@ -16,7 +16,7 @@ airflow db init
 airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@example.com
 ```
 
-![Inicjalizacja Airflow](images/1.png)
+![Inicjalizacja Airflow](1.png)
 
 W pliku konfiguracyjnym `airflow.cfg` ustawiono parametr `dags_folder` na ścieżkę folderu projektu, w którym umieszczany jest plik DAGa.
 
@@ -29,7 +29,7 @@ airflow scheduler
 
 Logowanie do interfejsu użytkownika Airflow w przeglądarce pod adresem `http://localhost:8080`:
 
-![Interfejs Airflow](images/2.png)
+![Interfejs Airflow](2.png)
 
 ---
 
@@ -41,7 +41,7 @@ Harmonogram DAGa ustawiono na `@daily` - uruchamianie codziennie.
 
 DAG widoczny na liście w interfejsie Airflow:
 
-![DAG na liście](images/3.png)
+![DAG na liście](3.png)
 
 ---
 
@@ -58,15 +58,15 @@ Struktura DAGa:
 
 Widok grafu DAGa w Airflow UI:
 
-![Graf DAGa](images/4.png)
+![Graf DAGa](4.png)
 
 Pomyślne wykonanie DAGa - wszystkie zadania zakończone sukcesem:
 
-![Wykonanie DAGa](images/5.png)
+![Wykonanie DAGa](5.png)
 
 Pliki modeli z wersjonowaniem zapisane w folderze `models/`:
 
-![Wersjonowane modele](images/6.png)
+![Wersjonowane modele](6.png)
 
 ---
 
